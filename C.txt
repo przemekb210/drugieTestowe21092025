@@ -1,0 +1,2 @@
+przykładowy tekst w pliku 
+dodaję nową linię tekstu 
